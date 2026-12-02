@@ -1,0 +1,6 @@
+{
+  "name": "高校eスポーツ部 運営・活動マニュアル",
+  "description": "部員と顧問教員が主体となって自主的・継続的に活動・運営していくための高校eスポーツ部総合マニュアル。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
