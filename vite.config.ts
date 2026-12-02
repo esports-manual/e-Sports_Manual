@@ -6,8 +6,8 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
-  base:'/e-Sports_Manual/';
   return {
+    base:'/e-Sports_Manual/',
     plugins: [
       react(),
       tailwindcss(),
